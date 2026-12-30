@@ -3,6 +3,7 @@ name: 🌱 Feature Request
 about: Suggest a feature for this project
 title: "🌱 Feature: Enter a short description of the issue"
 labels: "enhancement, feature request"
+type: "Feature"
 assignees: "dileepadev"
 ---
 
