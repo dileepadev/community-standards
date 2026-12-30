@@ -1,0 +1,15 @@
+# Opens a pull request when an action used in .github/workflows/ has an update.
+# A person reviews and merges it.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: chore
+      include: scope
+    groups:
+      actions:
+        patterns:
+          - "*"
