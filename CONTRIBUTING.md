@@ -86,6 +86,7 @@ Fully automated workflows (Level 5) are only allowed for automations listed in t
       - [ISSUE_TEMPLATE/](./.github/ISSUE_TEMPLATE) - Contains all issue templates
         - [agent_task.md](./.github/ISSUE_TEMPLATE/agent_task.md) - Template for tasks delegated to AI agents
         - [bug_report.md](./.github/ISSUE_TEMPLATE/bug_report.md) - Template for reporting bugs
+        - [config.yml](./.github/ISSUE_TEMPLATE/config.yml) - Settings for the issue template chooser
         - [documentation_update.md](./.github/ISSUE_TEMPLATE/documentation_update.md) - Template for documentation updates
         - [feature_request.md](./.github/ISSUE_TEMPLATE/feature_request.md) - Template for suggesting new features
         - [feedback.md](./.github/ISSUE_TEMPLATE/feedback.md) - Template for general feedback
@@ -103,10 +104,12 @@ Fully automated workflows (Level 5) are only allowed for automations listed in t
     - [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) - Contributor behavior guidelines
     - [COMMIT_MESSAGE_GUIDELINES.md](./COMMIT_MESSAGE_GUIDELINES.md) - Rules for writing commit messages
     - [CONTRIBUTING.md](./CONTRIBUTING.md) - How to contribute to the project
+    - [GOVERNANCE.md](./GOVERNANCE.md) - Who makes decisions and how
     - [LICENSE](./LICENSE) - Project license
     - [PULL_REQUEST_GUIDELINES.md](./PULL_REQUEST_GUIDELINES.md) - Pull request submission guidelines
     - [README.md](./README.md) - Project overview
     - [SECURITY.md](./SECURITY.md) - Security policy and reporting
+    - [SUPPORT.md](./SUPPORT.md) - Where to get help
     - [TODO.md](./TODO.md) - Tasks planned for future releases
     - [VERSIONING.md](./VERSIONING.md) - Versioning strategy for the project
 

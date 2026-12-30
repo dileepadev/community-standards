@@ -29,7 +29,7 @@ Read the full [AI Policy](AI_POLICY.md) for details.
 ## 🚀 Using These Standards
 
 1. Copy the files into your repository, keeping the `.github/` folder structure.
-2. Replace the project-specific details: the project name and links, the `dileepadev` username (in the issue templates and `.github/CODEOWNERS`), and the contact email `contact@dileepa.dev`.
+2. Replace the project-specific details: the project name and links, the `dileepadev` username (in the issue templates, `.github/CODEOWNERS`, and `GOVERNANCE.md`), and the contact email `contact@dileepa.dev`.
 3. Review [AI_POLICY.md](AI_POLICY.md), and update its **Project AI Declaration** and **Automation Register** for your project.
 4. Update the project-specific sections of [AGENTS.md](AGENTS.md), such as the project overview, structure, and commands.
 5. Create the labels that the templates and policies use: `bug`, `documentation`, `enhancement`, `feature request`, `feedback`, `other`, `ai-assisted`, `ai-agent`, and `breaking change`.
@@ -47,6 +47,7 @@ community-standards/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── agent_task.md
 │   │   ├── bug_report.md
+│   │   ├── config.yml
 │   │   ├── documentation_update.md
 │   │   ├── feature_request.md
 │   │   ├── feedback.md
@@ -66,10 +67,12 @@ community-standards/
 ├── CODE_OF_CONDUCT.md
 ├── COMMIT_MESSAGE_GUIDELINES.md
 ├── CONTRIBUTING.md
+├── GOVERNANCE.md
 ├── LICENSE
 ├── PULL_REQUEST_GUIDELINES.md
 ├── README.md
 ├── SECURITY.md
+├── SUPPORT.md
 ├── TODO.md
 └── VERSIONING.md
 ```
@@ -81,6 +84,8 @@ community-standards/
     - [agent_task.md](.github/ISSUE_TEMPLATE/agent_task.md) - Form for defining well-scoped tasks for AI agents, with a human sponsor.
 
     - [bug_report.md](.github/ISSUE_TEMPLATE/bug_report.md) - Form for reporting bugs with all necessary details, including any AI assistance.
+
+    - [config.yml](.github/ISSUE_TEMPLATE/config.yml) - Settings for the issue template chooser, with a link for security reports.
 
     - [documentation_update.md](.github/ISSUE_TEMPLATE/documentation_update.md) - Form for suggesting documentation improvements.
 
@@ -116,6 +121,8 @@ community-standards/
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) - Step-by-step guide for contributing to the project, including with AI tools and AI agents.
 
+- [GOVERNANCE.md](GOVERNANCE.md) - Who makes decisions, and how the standards change.
+
 - [LICENSE](LICENSE) - Legal license defining how the project can be used, modified, and distributed.
 
 - [PULL_REQUEST_GUIDELINES.md](PULL_REQUEST_GUIDELINES.md) - Best practices for naming, describing, reviewing, and submitting pull requests, including those opened by AI agents.
@@ -123,6 +130,8 @@ community-standards/
 - [README.md](README.md) - This file: overview and structure of the project.
 
 - [SECURITY.md](SECURITY.md) - Guidelines for responsibly reporting security vulnerabilities, including AI-assisted reports and AI agent risks.
+
+- [SUPPORT.md](SUPPORT.md) - Where to ask questions and get help.
 
 - [TODO.md](TODO.md) - Planned tasks and features scheduled for upcoming releases.
 

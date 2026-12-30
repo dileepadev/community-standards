@@ -31,6 +31,12 @@ Changes are organized into the following categories:
     - Markdown lint rules shared by contributors and AI agents
   - `.github/workflows/ci.yml`
     - Lint Markdown, check links and hidden characters, and validate `CITATION.cff` on every pull request
+  - `SUPPORT.md`
+    - Where to ask questions, report problems, and get help
+  - `GOVERNANCE.md`
+    - Roles, how decisions are made, and how the standards change
+  - `.github/ISSUE_TEMPLATE/config.yml`
+    - Link security reports to `SECURITY.md` and turn off blank issues
   - `scripts/check_docs.py`
     - Find broken relative links, missing anchors, and hidden Unicode characters, locally and in CI
 - New labels used by the templates and the AI policy: `ai-assisted`, `ai-agent`, and `breaking change`
