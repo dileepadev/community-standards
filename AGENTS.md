@@ -22,7 +22,7 @@ Instructions for AI coding agents working in this repository. Most agents read t
 ## Project Overview
 
 - This repository holds **community standards**: governance documents, contribution guidelines, and GitHub issue and pull request templates that are reused across projects.
-- It contains **Markdown files only**, plus `CITATION.cff` (YAML), `.markdownlint.jsonc`, and `.github/CODEOWNERS`. There is no application code, build step, or package manager.
+- It contains **Markdown files**, plus `CITATION.cff` (YAML), `.markdownlint.jsonc`, `.github/CODEOWNERS`, and the checks in `scripts/` and `.github/workflows/`. There is no application code, build step, or package manager.
 - A small wording change can change how people and AI agents behave in every project that adopts these standards. Treat every sentence with the same care as code.
 
 ## Project Structure
@@ -32,6 +32,7 @@ Instructions for AI coding agents working in this repository. Most agents read t
 | `.github/ISSUE_TEMPLATE/`          | Issue templates, including `agent_task.md` for tasks delegated to AI agents |
 | `.github/CODEOWNERS`               | Required human reviewers for every file                                     |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Pull request template, including the AI involvement section                 |
+| `.github/workflows/ci.yml`         | Runs the checks in [Commands](#commands) on every pull request              |
 | `.markdownlint.jsonc`              | Markdown lint rules                                                         |
 | `AGENTS.md`                        | This file: instructions for AI agents                                       |
 | `AI_POLICY.md`                     | AI involvement levels, disclosure, accountability, and rules for AI agents  |
@@ -44,6 +45,7 @@ Instructions for AI coding agents working in this repository. Most agents read t
 | `LICENSE`                          | MIT License                                                                 |
 | `PULL_REQUEST_GUIDELINES.md`       | Pull request title format, AI disclosure, and review rules                  |
 | `README.md`                        | Overview, adoption steps, and file structure                                |
+| `scripts/check_docs.py`            | Checks links, anchors, and hidden Unicode characters                        |
 | `SECURITY.md`                      | Vulnerability reporting, plus AI and agent security                         |
 | `TODO.md`                          | Planned work                                                                |
 | `VERSIONING.md`                    | Versioning and release process                                              |
@@ -56,14 +58,14 @@ There is no build step or test suite. Run these checks from the repository root 
 # Lint all Markdown files (rules are in .markdownlint.jsonc)
 npx --yes markdownlint-cli2 "**/*.md"
 
-# Find hidden or bidirectional Unicode characters (should print nothing; needs GNU grep)
-LC_ALL=C.UTF-8 grep -rnP '[\x{200B}-\x{200F}\x{202A}-\x{202E}\x{2060}-\x{2064}\x{2066}-\x{2069}\x{FEFF}\x{E0000}-\x{E007F}]' --exclude-dir=.git --exclude-dir=node_modules .
+# Check relative links, #anchors, and hidden or bidirectional Unicode characters (needs Python)
+python3 scripts/check_docs.py
 
 # Validate CITATION.cff against the Citation File Format schema (needs Python and pipx)
-pipx run cffconvert --validate
+pipx run cffconvert==2.0.0 --validate
 ```
 
-Also check by hand that every relative link and `#anchor` you added or changed points to an existing file and heading.
+CI runs the same checks on every pull request. It does not check external links, so open every one that you add or change.
 
 If a tool is not available, say so in the pull request instead of skipping the check silently.
 

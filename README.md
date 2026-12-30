@@ -51,8 +51,12 @@ community-standards/
 │   │   ├── feature_request.md
 │   │   ├── feedback.md
 │   │   └── other.md
+│   ├── workflows/
+│   │   └── ci.yml
 │   ├── CODEOWNERS
 │   └── PULL_REQUEST_TEMPLATE.md
+├── scripts/
+│   └── check_docs.py
 ├── .markdownlint.jsonc
 ├── AGENTS.md
 ├── AI_POLICY.md
@@ -70,7 +74,7 @@ community-standards/
 └── VERSIONING.md
 ```
 
-- [.github/](.github/) - GitHub-specific configuration: issue and pull request templates, and code owners.
+- [.github/](.github/) - GitHub-specific configuration: issue and pull request templates, code owners, and the CI workflow.
 
   - [ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/) - Pre-made forms that guide contributors to report consistent issues.
 
@@ -86,9 +90,13 @@ community-standards/
 
     - [other.md](.github/ISSUE_TEMPLATE/other.md) - Form for issues that don't fit other categories.
 
+  - [workflows/ci.yml](.github/workflows/ci.yml) - Checks that run on every pull request: Markdown lint, links, hidden characters, and citation metadata.
+
   - [CODEOWNERS](.github/CODEOWNERS) - Required human reviewers for every file, including policy and AI agent instruction files.
 
   - [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) - Checklist to ensure pull requests are complete, reviewed properly, and disclose their AI involvement.
+
+- [scripts/check_docs.py](scripts/check_docs.py) - Finds broken relative links, missing anchors, and hidden Unicode characters. CI runs it, and you can run it locally.
 
 - [.markdownlint.jsonc](.markdownlint.jsonc) - Markdown lint rules shared by contributors and AI agents.
 
