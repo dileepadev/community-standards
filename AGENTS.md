@@ -22,7 +22,7 @@ Instructions for AI coding agents working in this repository. Most agents read t
 ## Project Overview
 
 - This repository holds **community standards**: governance documents, contribution guidelines, and GitHub issue and pull request templates that are reused across projects.
-- It contains **Markdown files**, plus `CITATION.cff` (YAML), `.markdownlint.jsonc`, `.github/CODEOWNERS`, and the checks in `scripts/` and `.github/workflows/`. There is no application code, build step, or package manager.
+- It contains **Markdown files**, plus `CITATION.cff` and the issue template `config.yml` (YAML), `.markdownlint.jsonc`, `.github/CODEOWNERS`, and the checks in `scripts/` and `.github/workflows/`. There is no application code, build step, or package manager.
 - A small wording change can change how people and AI agents behave in every project that adopts these standards. Treat every sentence with the same care as code.
 
 ## Project Structure
@@ -42,11 +42,13 @@ Instructions for AI coding agents working in this repository. Most agents read t
 | `CODE_OF_CONDUCT.md`               | Contributor Covenant 3.0, plus a section on AI tools and automation         |
 | `COMMIT_MESSAGE_GUIDELINES.md`     | Commit message format and AI attribution trailers                           |
 | `CONTRIBUTING.md`                  | How to contribute, including with AI tools and agents                       |
+| `GOVERNANCE.md`                    | Roles, and how decisions are made                                           |
 | `LICENSE`                          | MIT License                                                                 |
 | `PULL_REQUEST_GUIDELINES.md`       | Pull request title format, AI disclosure, and review rules                  |
 | `README.md`                        | Overview, adoption steps, and file structure                                |
 | `scripts/check_docs.py`            | Checks links, anchors, and hidden Unicode characters                        |
 | `SECURITY.md`                      | Vulnerability reporting, plus AI and agent security                         |
+| `SUPPORT.md`                       | Where to get help                                                           |
 | `TODO.md`                          | Planned work                                                                |
 | `VERSIONING.md`                    | Versioning and release process                                              |
 
