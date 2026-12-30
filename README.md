@@ -31,7 +31,7 @@ Read the full [AI Policy](AI_POLICY.md) for details.
 1. Copy the files into your repository, keeping the `.github/` folder structure.
 2. Replace the project-specific details: the project name and links, the `dileepadev` username (in the issue templates, `.github/CODEOWNERS`, and `GOVERNANCE.md`), and the contact email `contact@dileepa.dev`.
 3. Review [AI_POLICY.md](AI_POLICY.md), and update its **Project AI Declaration** and **Automation Register** for your project.
-4. Update the project-specific sections of [AGENTS.md](AGENTS.md), such as the project overview, structure, and commands.
+4. Update the project-specific sections of [AGENTS.md](AGENTS.md), such as the project overview, structure, and commands, and the summary in [.github/copilot-instructions.md](.github/copilot-instructions.md).
 5. Create the labels that the templates and policies use: `bug`, `documentation`, `enhancement`, `feature request`, `feedback`, `other`, `ai-assisted`, `ai-agent`, and `breaking change`.
 6. Configure your repository settings:
    - Protect the default branch: require pull requests, reviews from Code Owners, and passing status checks.
@@ -55,6 +55,7 @@ community-standards/
 │   ├── workflows/
 │   │   └── ci.yml
 │   ├── CODEOWNERS
+│   ├── copilot-instructions.md
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── scripts/
 │   └── check_docs.py
@@ -64,6 +65,7 @@ community-standards/
 ├── BRANCH_NAMING_GUIDELINES.md
 ├── CHANGELOG.md
 ├── CITATION.cff
+├── CLAUDE.md
 ├── CODE_OF_CONDUCT.md
 ├── COMMIT_MESSAGE_GUIDELINES.md
 ├── CONTRIBUTING.md
@@ -99,6 +101,8 @@ community-standards/
 
   - [CODEOWNERS](.github/CODEOWNERS) - Required human reviewers for every file, including policy and AI agent instruction files.
 
+  - [copilot-instructions.md](.github/copilot-instructions.md) - Short summary of `AGENTS.md` for GitHub Copilot features that do not read it.
+
   - [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) - Checklist to ensure pull requests are complete, reviewed properly, and disclose their AI involvement.
 
 - [scripts/check_docs.py](scripts/check_docs.py) - Finds broken relative links, missing anchors, and hidden Unicode characters. CI runs it, and you can run it locally.
@@ -114,6 +118,8 @@ community-standards/
 - [CHANGELOG.md](CHANGELOG.md) - Record of all project updates, features, and fixes organized by version.
 
 - [CITATION.cff](CITATION.cff) - Proper format for citing this project in academic or formal references.
+
+- [CLAUDE.md](CLAUDE.md) - Imports `AGENTS.md` for Claude Code.
 
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) - Community standards for respectful and inclusive behavior (Contributor Covenant 3.0), including AI tools and automated participants.
 

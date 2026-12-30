@@ -93,6 +93,7 @@ Fully automated workflows (Level 5) are only allowed for automations listed in t
         - [other.md](./.github/ISSUE_TEMPLATE/other.md) - Template for other types of issues
       - [workflows/ci.yml](./.github/workflows/ci.yml) - Checks that run on every pull request
       - [CODEOWNERS](./.github/CODEOWNERS) - Required human reviewers for each file
+      - [copilot-instructions.md](./.github/copilot-instructions.md) - Summary of AGENTS.md for GitHub Copilot
       - [PULL_REQUEST_TEMPLATE.md](./.github/PULL_REQUEST_TEMPLATE.md) - Template for pull request submissions
     - [scripts/check_docs.py](./scripts/check_docs.py) - Link and hidden character checks
     - [.markdownlint.jsonc](./.markdownlint.jsonc) - Markdown lint rules
@@ -101,6 +102,7 @@ Fully automated workflows (Level 5) are only allowed for automations listed in t
     - [BRANCH_NAMING_GUIDELINES.md](./BRANCH_NAMING_GUIDELINES.md) - Branch naming rules
     - [CHANGELOG.md](./CHANGELOG.md) - Record of project changes
     - [CITATION.cff](./CITATION.cff) - Standardized citation information for the repository
+    - [CLAUDE.md](./CLAUDE.md) - Imports AGENTS.md for Claude Code
     - [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) - Contributor behavior guidelines
     - [COMMIT_MESSAGE_GUIDELINES.md](./COMMIT_MESSAGE_GUIDELINES.md) - Rules for writing commit messages
     - [CONTRIBUTING.md](./CONTRIBUTING.md) - How to contribute to the project

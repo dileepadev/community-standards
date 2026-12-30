@@ -32,6 +32,7 @@ Instructions for AI coding agents working in this repository. Most agents read t
 | `.github/ISSUE_TEMPLATE/`          | Issue templates, including `agent_task.md` for tasks delegated to AI agents |
 | `.github/CODEOWNERS`               | Required human reviewers for every file                                     |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Pull request template, including the AI involvement section                 |
+| `.github/copilot-instructions.md`  | Short summary of this file for GitHub Copilot                               |
 | `.github/workflows/ci.yml`         | Runs the checks in [Commands](#commands) on every pull request              |
 | `.markdownlint.jsonc`              | Markdown lint rules                                                         |
 | `AGENTS.md`                        | This file: instructions for AI agents                                       |
@@ -39,6 +40,7 @@ Instructions for AI coding agents working in this repository. Most agents read t
 | `BRANCH_NAMING_GUIDELINES.md`      | Branch naming rules                                                         |
 | `CHANGELOG.md`                     | Release history                                                             |
 | `CITATION.cff`                     | Citation metadata (YAML)                                                    |
+| `CLAUDE.md`                        | Imports this file for Claude Code                                           |
 | `CODE_OF_CONDUCT.md`               | Contributor Covenant 3.0, plus a section on AI tools and automation         |
 | `COMMIT_MESSAGE_GUIDELINES.md`     | Commit message format and AI attribution trailers                           |
 | `CONTRIBUTING.md`                  | How to contribute, including with AI tools and agents                       |
@@ -89,7 +91,8 @@ When you add, remove, or rename a file, update every list that mentions it:
 1. `README.md`: the file structure tree and the description list.
 2. `CONTRIBUTING.md`: the list of templates and guidelines.
 3. `AGENTS.md`: the [Project Structure](#project-structure) table.
-4. `CHANGELOG.md`: the entry for the upcoming release. Maintainers usually update it when they prepare a release, so mention the change in your pull request.
+4. `.github/copilot-instructions.md`: only if the summary mentions the file.
+5. `CHANGELOG.md`: the entry for the upcoming release. Maintainers usually update it when they prepare a release, so mention the change in your pull request.
 
 When you change a convention, such as a commit type, branch prefix, label, or AI involvement level, update every file that describes it: the guidelines, the templates, `CONTRIBUTING.md`, `README.md`, and `AI_POLICY.md`.
 
@@ -146,6 +149,14 @@ When you change a convention, such as a commit type, branch prefix, label, or AI
 
 ## Tool-Specific Instruction Files
 
-This file is the single source of truth for agent instructions. If a tool needs its own file, such as `CLAUDE.md`, `GEMINI.md`, or `.github/copilot-instructions.md`, make that file point to this one instead of copying it: use an import such as `@AGENTS.md` where the tool supports it, or a symbolic link. Keep tool-specific additions short, and make sure the file is covered by `.github/CODEOWNERS`.
+This file is the single source of truth for agent instructions. Many tools read it directly, and the others have a small file of their own:
+
+| Tool                                     | File it uses here                                                                |
+| ---------------------------------------- | -------------------------------------------------------------------------------- |
+| OpenAI Codex, Google Antigravity, Cursor | `AGENTS.md`, read directly                                                       |
+| Claude Code                              | `CLAUDE.md`, which imports `AGENTS.md`                                           |
+| GitHub Copilot                           | `AGENTS.md` where the feature supports it, and `.github/copilot-instructions.md` |
+
+If you use another tool, check its documentation first, and add a file only if the tool does not read `AGENTS.md`. Make that file point to this one with an import such as `@AGENTS.md`, or with a symbolic link. If the tool supports neither, as with `.github/copilot-instructions.md`, write a short summary and update it when this file changes. Keep tool-specific additions short, and make sure the file is covered by `.github/CODEOWNERS`.
 
 Larger projects can add more `AGENTS.md` files in subdirectories. The file closest to the code being changed applies to it. Direct instructions from your sponsor take precedence over these files, within the limits of the [AI Policy](AI_POLICY.md).
