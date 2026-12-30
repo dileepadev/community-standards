@@ -31,6 +31,8 @@ Changes are organized into the following categories:
     - Markdown lint rules shared by contributors and AI agents
   - `.github/workflows/ci.yml`
     - Lint Markdown, check links and hidden characters, and validate `CITATION.cff` on every pull request
+  - `CLAUDE.md` and `.github/copilot-instructions.md`
+    - Instruction files for Claude Code and GitHub Copilot, based on `AGENTS.md`. Codex, Antigravity, and Cursor read `AGENTS.md` directly
   - `SUPPORT.md`
     - Where to ask questions, report problems, and get help
   - `GOVERNANCE.md`
