@@ -128,6 +128,10 @@ community-standards/
 
 - [VERSIONING.md](VERSIONING.md) - Versioning strategy for tracking releases and backward compatibility.
 
+## ⚖️ License
+
+This repository is available under the [MIT License](LICENSE), except for [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). It is adapted from the Contributor Covenant 3.0 and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). If you copy it into your project, keep its **Attribution** section, and share your adapted version under the same license.
+
 ## 💬 Contact
 
 If you have any questions or suggestions regarding these community standards, feel free to open an issue or submit a pull request in this repository.
