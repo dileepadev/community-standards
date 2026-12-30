@@ -22,7 +22,7 @@ Instructions for AI coding agents working in this repository. Most agents read t
 ## Project Overview
 
 - This repository holds **community standards**: governance documents, contribution guidelines, and GitHub issue and pull request templates that are reused across projects.
-- It contains **Markdown files**, plus `CITATION.cff` and the issue template `config.yml` (YAML), `.markdownlint.jsonc`, `.github/CODEOWNERS`, and the checks in `scripts/` and `.github/workflows/`. There is no application code, build step, or package manager.
+- It contains **Markdown files**, plus a few configuration files, `CITATION.cff`, `.github/CODEOWNERS`, and the checks in `scripts/` and `.github/workflows/`. There is no application code, build step, or package manager.
 - A small wording change can change how people and AI agents behave in every project that adopts these standards. Treat every sentence with the same care as code.
 
 ## Project Structure
@@ -31,16 +31,20 @@ Instructions for AI coding agents working in this repository. Most agents read t
 | ---------------------------------- | --------------------------------------------------------------------------- |
 | `.github/ISSUE_TEMPLATE/`          | Issue templates, including `agent_task.md` for tasks delegated to AI agents |
 | `.github/CODEOWNERS`               | Required human reviewers for every file                                     |
+| `.github/dependabot.yml`           | Weekly updates for the actions used in CI                                   |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Pull request template, including the AI involvement section                 |
-| `.github/copilot-instructions.md`  | Short summary of this file for GitHub Copilot                               |
+| `.github/copilot-instructions.md`  | Points GitHub Copilot to this file                                          |
 | `.github/workflows/ci.yml`         | Runs the checks in [Commands](#commands) on every pull request              |
+| `.vscode/settings.json`            | Stops VS Code from treating `CODEOWNERS` as Markdown                        |
+| `.editorconfig`                    | Line endings, indentation, and final newlines                               |
+| `.gitignore`                       | Files that Git ignores                                                      |
 | `.markdownlint.jsonc`              | Markdown lint rules                                                         |
 | `AGENTS.md`                        | This file: instructions for AI agents                                       |
 | `AI_POLICY.md`                     | AI involvement levels, disclosure, accountability, and rules for AI agents  |
 | `BRANCH_NAMING_GUIDELINES.md`      | Branch naming rules                                                         |
 | `CHANGELOG.md`                     | Release history                                                             |
 | `CITATION.cff`                     | Citation metadata (YAML)                                                    |
-| `CLAUDE.md`                        | Imports this file for Claude Code                                           |
+| `CLAUDE.md`                        | Points Claude Code to this file                                             |
 | `CODE_OF_CONDUCT.md`               | Contributor Covenant 3.0, plus a section on AI tools and automation         |
 | `COMMIT_MESSAGE_GUIDELINES.md`     | Commit message format and AI attribution trailers                           |
 | `CONTRIBUTING.md`                  | How to contribute, including with AI tools and agents                       |
@@ -91,8 +95,7 @@ When you add, remove, or rename a file, update every list that mentions it:
 1. `README.md`: the file structure tree and the description list.
 2. `CONTRIBUTING.md`: the list of templates and guidelines.
 3. `AGENTS.md`: the [Project Structure](#project-structure) table.
-4. `.github/copilot-instructions.md`: only if the summary mentions the file.
-5. `CHANGELOG.md`: the entry for the upcoming release. Maintainers usually update it when they prepare a release, so mention the change in your pull request.
+4. `CHANGELOG.md`: the entry for the upcoming release. Maintainers usually update it when they prepare a release, so mention the change in your pull request.
 
 When you change a convention, such as a commit type, branch prefix, label, or AI involvement level, update every file that describes it: the guidelines, the templates, `CONTRIBUTING.md`, `README.md`, and `AI_POLICY.md`.
 
@@ -157,6 +160,6 @@ This file is the single source of truth for agent instructions. Many tools read 
 | Claude Code                              | `CLAUDE.md`, which imports `AGENTS.md`                                           |
 | GitHub Copilot                           | `AGENTS.md` where the feature supports it, and `.github/copilot-instructions.md` |
 
-If you use another tool, check its documentation first, and add a file only if the tool does not read `AGENTS.md`. Make that file point to this one with an import such as `@AGENTS.md`, or with a symbolic link. If the tool supports neither, as with `.github/copilot-instructions.md`, write a short summary and update it when this file changes. Keep tool-specific additions short, and make sure the file is covered by `.github/CODEOWNERS`.
+If you use another tool, check its documentation first, and add a file only if the tool does not read `AGENTS.md`. Give that file one line, `Follow @AGENTS.md`, instead of copying these instructions, and make sure the file is covered by `.github/CODEOWNERS`.
 
 Larger projects can add more `AGENTS.md` files in subdirectories. The file closest to the code being changed applies to it. Direct instructions from your sponsor take precedence over these files, within the limits of the [AI Policy](AI_POLICY.md).

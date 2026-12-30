@@ -31,8 +31,8 @@ Read the full [AI Policy](AI_POLICY.md) for details.
 1. Copy the files into your repository, keeping the `.github/` folder structure.
 2. Replace the project-specific details: the project name and links, the `dileepadev` username (in the issue templates, `.github/CODEOWNERS`, and `GOVERNANCE.md`), and the contact email `contact@dileepa.dev`.
 3. Review [AI_POLICY.md](AI_POLICY.md), and update its **Project AI Declaration** and **Automation Register** for your project.
-4. Update the project-specific sections of [AGENTS.md](AGENTS.md), such as the project overview, structure, and commands, and the summary in [.github/copilot-instructions.md](.github/copilot-instructions.md).
-5. Create the labels that the templates and policies use: `bug`, `documentation`, `enhancement`, `feature request`, `feedback`, `other`, `ai-assisted`, `ai-agent`, and `breaking change`.
+4. Update the project-specific sections of [AGENTS.md](AGENTS.md), such as the project overview, structure, and commands.
+5. Create the labels that the templates and policies use: `bug`, `documentation`, `enhancement`, `feature request`, `feedback`, `other`, `ai-assisted`, `ai-agent`, and `breaking change`. The issue templates also set the issue types `Bug`, `Feature`, and `Task`. If your repository does not have them, remove the `type` lines.
 6. Configure your repository settings:
    - Protect the default branch: require pull requests, reviews from Code Owners, and passing status checks.
    - Require approval before workflows run on pull requests from outside contributors and AI agents.
@@ -56,9 +56,14 @@ community-standards/
 │   │   └── ci.yml
 │   ├── CODEOWNERS
 │   ├── copilot-instructions.md
+│   ├── dependabot.yml
 │   └── PULL_REQUEST_TEMPLATE.md
+├── .vscode/
+│   └── settings.json
 ├── scripts/
 │   └── check_docs.py
+├── .editorconfig
+├── .gitignore
 ├── .markdownlint.jsonc
 ├── AGENTS.md
 ├── AI_POLICY.md
@@ -79,7 +84,7 @@ community-standards/
 └── VERSIONING.md
 ```
 
-- [.github/](.github/) - GitHub-specific configuration: issue and pull request templates, code owners, and the CI workflow.
+- [.github/](.github/) - GitHub-specific configuration: issue and pull request templates, code owners, the CI workflow, and Dependabot.
 
   - [ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE/) - Pre-made forms that guide contributors to report consistent issues.
 
@@ -101,11 +106,19 @@ community-standards/
 
   - [CODEOWNERS](.github/CODEOWNERS) - Required human reviewers for every file, including policy and AI agent instruction files.
 
-  - [copilot-instructions.md](.github/copilot-instructions.md) - Short summary of `AGENTS.md` for GitHub Copilot features that do not read it.
+  - [copilot-instructions.md](.github/copilot-instructions.md) - Points GitHub Copilot to `AGENTS.md`.
+
+  - [dependabot.yml](.github/dependabot.yml) - Weekly pull requests that update the actions used in the CI workflow.
 
   - [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) - Checklist to ensure pull requests are complete, reviewed properly, and disclose their AI involvement.
 
+- [.vscode/settings.json](.vscode/settings.json) - Stops VS Code from treating `CODEOWNERS` as Markdown.
+
 - [scripts/check_docs.py](scripts/check_docs.py) - Finds broken relative links, missing anchors, and hidden Unicode characters. CI runs it, and you can run it locally.
+
+- [.editorconfig](.editorconfig) - Line endings, indentation, and final newlines for every editor.
+
+- [.gitignore](.gitignore) - Files that Git ignores, such as caches, `.env` files, and personal settings.
 
 - [.markdownlint.jsonc](.markdownlint.jsonc) - Markdown lint rules shared by contributors and AI agents.
 
@@ -119,7 +132,7 @@ community-standards/
 
 - [CITATION.cff](CITATION.cff) - Proper format for citing this project in academic or formal references.
 
-- [CLAUDE.md](CLAUDE.md) - Imports `AGENTS.md` for Claude Code.
+- [CLAUDE.md](CLAUDE.md) - Points Claude Code to `AGENTS.md`.
 
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) - Community standards for respectful and inclusive behavior (Contributor Covenant 3.0), including AI tools and automated participants.
 
