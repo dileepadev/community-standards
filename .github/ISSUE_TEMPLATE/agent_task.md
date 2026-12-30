@@ -3,6 +3,7 @@ name: 🤖 Agent Task
 about: Define a well-scoped task for an AI coding agent, with a human sponsor
 title: "🤖 Agent Task: Enter a short description of the task"
 labels: "ai-agent"
+type: "Task"
 assignees: "dileepadev"
 ---
 
