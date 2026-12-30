@@ -78,7 +78,7 @@ Fully automated workflows (Level 5) are only allowed for automations listed in t
 - Follow the project's code style.
 - Update documentation if necessary.
 - Add tests if applicable.
-- Ensure all tests pass before submitting your changes.
+- Ensure all tests pass before submitting your changes. In this repository, run the checks listed in [AGENTS.md](AGENTS.md#commands).
 - Keep your pull request focused and avoid unrelated changes.
 - Refer to the following templates and guidelines before submitting your changes:
   - [community-standards/](./) - Root directory of the repository
@@ -90,8 +90,10 @@ Fully automated workflows (Level 5) are only allowed for automations listed in t
         - [feature_request.md](./.github/ISSUE_TEMPLATE/feature_request.md) - Template for suggesting new features
         - [feedback.md](./.github/ISSUE_TEMPLATE/feedback.md) - Template for general feedback
         - [other.md](./.github/ISSUE_TEMPLATE/other.md) - Template for other types of issues
+      - [workflows/ci.yml](./.github/workflows/ci.yml) - Checks that run on every pull request
       - [CODEOWNERS](./.github/CODEOWNERS) - Required human reviewers for each file
       - [PULL_REQUEST_TEMPLATE.md](./.github/PULL_REQUEST_TEMPLATE.md) - Template for pull request submissions
+    - [scripts/check_docs.py](./scripts/check_docs.py) - Link and hidden character checks
     - [.markdownlint.jsonc](./.markdownlint.jsonc) - Markdown lint rules
     - [AGENTS.md](./AGENTS.md) - Instructions for AI agents
     - [AI_POLICY.md](./AI_POLICY.md) - Rules for using AI tools and AI agents
