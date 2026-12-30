@@ -29,10 +29,16 @@ Changes are organized into the following categories:
     - Human ownership of every file, with policy and AI agent instruction files listed explicitly
   - `.markdownlint.jsonc`
     - Markdown lint rules shared by contributors and AI agents
+  - `.github/dependabot.yml`
+    - Open a weekly pull request that updates the actions used in CI
+  - `.editorconfig` and `.gitignore`
+    - Shared formatting settings, and files to keep out of Git, such as caches and `.env` files
+  - `.vscode/settings.json`
+    - Stop VS Code from treating `CODEOWNERS` as Markdown and showing false lint warnings
   - `.github/workflows/ci.yml`
     - Lint Markdown, check links and hidden characters, and validate `CITATION.cff` on every pull request
   - `CLAUDE.md` and `.github/copilot-instructions.md`
-    - Instruction files for Claude Code and GitHub Copilot, based on `AGENTS.md`. Codex, Antigravity, and Cursor read `AGENTS.md` directly
+    - One-line files that point Claude Code and GitHub Copilot to `AGENTS.md`. Codex, Antigravity, and Cursor read `AGENTS.md` directly
   - `SUPPORT.md`
     - Where to ask questions, report problems, and get help
   - `GOVERNANCE.md`
@@ -53,6 +59,7 @@ Changes are organized into the following categories:
 - Update selected files:
   - `.github/ISSUE_TEMPLATE/*.md`
     - Add an AI Assistance section (required in bug reports, and in other issues when AI was used)
+    - Set the issue type (`Bug`, `Feature`, or `Task`) in every template except feedback
   - `CONTRIBUTING.md`
     - Add Before You Start, Using AI Tools, and Contributing with AI Agents sections
   - `COMMIT_MESSAGE_GUIDELINES.md`
