@@ -1,0 +1,15 @@
+{
+  // CODEOWNERS uses .gitignore-style patterns, not Markdown. The "ignore" language
+  // highlights its # comments correctly and keeps markdownlint from linting it.
+  "files.associations": {
+    "CODEOWNERS": "ignore"
+  },
+  "cSpell.words": [
+    "Anson",
+    "automations",
+    "cffconvert",
+    "sandboxed",
+    "ufeff",
+    "unreviewed"
+  ]
+}

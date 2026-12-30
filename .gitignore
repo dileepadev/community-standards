@@ -1,0 +1,23 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Personal settings for AI coding agents
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Python
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# Node.js
+node_modules/
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+*.swp

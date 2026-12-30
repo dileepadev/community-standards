@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Check the links and characters in this repository's files.
 
 Run from anywhere. It needs Python 3.9 or later, no packages, and no network:
@@ -17,7 +16,7 @@ from pathlib import Path
 from urllib.parse import unquote, urldefrag
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", ".venv", "node_modules"}
+SKIP_DIRS = {".git", ".mypy_cache", ".ruff_cache", ".venv", "__pycache__", "node_modules"}
 # Links in the pull request template start with this, so that they work in pull
 # request descriptions. They point to the root of the repository.
 PR_LINK_PREFIX = "../blob/HEAD/"

@@ -128,6 +128,8 @@ Level 5 automations run without per-change human review, so they need the strong
 > [!TIP]
 > Add a row before you enable a Level 5 automation, and remove the row when you retire it.
 
+Tools that only open pull requests for a person to review and merge, such as Dependabot version updates, are not Level 5 automations and do not need a row.
+
 ## Maintainer Use of AI
 
 Maintainers follow this same policy. In addition:
