@@ -3,5 +3,7 @@
 // Run from the repository root: npx --yes markdownlint-cli2 "**/*.md"
 {
   // Allow long lines: paragraphs in this repository are not hard-wrapped.
-  "MD013": false
+  "MD013": false,
+  // Allow files without a title: agent files such as CLAUDE.md are a single line.
+  "MD041": false
 }
