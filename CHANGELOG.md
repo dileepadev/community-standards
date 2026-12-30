@@ -13,7 +13,7 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
-## [v2.0.0] - 2026-11-04
+## [v2.0.0] - 2026-12-31
 
 ### Added - v2.0.0
 
@@ -29,6 +29,10 @@ Changes are organized into the following categories:
     - Human ownership of every file, with policy and AI agent instruction files listed explicitly
   - `.markdownlint.jsonc`
     - Markdown lint rules shared by contributors and AI agents
+  - `.github/workflows/ci.yml`
+    - Lint Markdown, check links and hidden characters, and validate `CITATION.cff` on every pull request
+  - `scripts/check_docs.py`
+    - Find broken relative links, missing anchors, and hidden Unicode characters, locally and in CI
 - New labels used by the templates and the AI policy: `ai-assisted`, `ai-agent`, and `breaking change`
 
 ### Changed - v2.0.0
@@ -54,7 +58,7 @@ Changes are organized into the following categories:
   - `VERSIONING.md`
     - Add breaking-change rules for standards and rules for AI and automation in releases
   - `README.md`
-    - Add an AI-era overview, adoption steps, and the updated file structure
+    - Add an AI-era overview, adoption steps, the updated file structure, and a License section
   - `CITATION.cff`
     - Update the version, release date, abstract, and keywords
 
